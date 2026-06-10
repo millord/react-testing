@@ -30,7 +30,7 @@ export default function FetchAxios() {
         setError(error);
         setLoading(false);
       });
-      return () => controller.abort()
+    return () => controller.abort();
   }, []);
 
   if (loading) {

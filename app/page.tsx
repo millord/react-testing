@@ -1,21 +1,21 @@
-import PracticeComponent from './components/basic-book/2-part/PracticeComponent';
-import FetchVanilla from './components/advanced-book/6-part/Vanila';
-import LifeCycle from './components/basic-book/3-part/LifeCycle';
-import FetchAxios from './components/advanced-book/6-part/Axios';
-import FetchExamplePost from './components/advanced-book/6-part/Vanilla.POST';
-import FetchExampleAxiosPost from './components/advanced-book/6-part/Axios.POST';
-import FetchVanillaWithHeaders from './components/advanced-book/6-part/VanillaHeaders';
+import FetchVanilla from './components/2-advanced-book/6-Data fetching/Vanila';
+import LifeCycle from './components/1-basic-book/3-Lifecycle and Hook/LifeCycle';
+import FetchAxios from './components/2-advanced-book/6-Data fetching/Axios';
+import FetchExamplePost from './components/2-advanced-book/6-Data fetching/Vanilla.POST';
+import FetchExampleAxiosPost from './components/2-advanced-book/6-Data fetching/Axios.POST';
+import FetchVanillaWithHeaders from './components/2-advanced-book/6-Data fetching/VanillaHeaders';
+import ControlledForm from './components/1-basic-book/6-Part Forms and User Input/1-ControlledForm';
 
 export default function Home() {
   return (
     <div>
       <h1>Main Page</h1>
-      <PracticeComponent />
-      <LifeCycle />
+      <ControlledForm />
       {/* <FetchVanilla /> */}
       {/* <FetchExamplePost /> */}
       {/* <FetchExampleAxiosPost /> */}
-      <FetchVanillaWithHeaders />
+      {/* <FetchVanillaWithHeaders /> */}
+      {/* <LifeCycle /> */}
     </div>
   );
 }
