@@ -1,3 +1,5 @@
+'use client';
+
 // 1- Accessing Input Values
 //import { useRef } from 'react';
 // function UncontrolledForm() {

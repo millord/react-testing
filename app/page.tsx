@@ -4,18 +4,20 @@ import FetchAxios from './components/2-advanced-book/6-Data fetching/Axios';
 import FetchExamplePost from './components/2-advanced-book/6-Data fetching/Vanilla.POST';
 import FetchExampleAxiosPost from './components/2-advanced-book/6-Data fetching/Axios.POST';
 import FetchVanillaWithHeaders from './components/2-advanced-book/6-Data fetching/VanillaHeaders';
-import ControlledForm from './components/1-basic-book/6-Part Forms and User Input/1-ControlledForm';
+import TextInput from './components/1-basic-book/6-Part Forms and User Input/2-OnChange';
+// import ControlledForm from './components/1-basic-book/6-Part Forms and User Input/1-ControlledForm';
 
 export default function Home() {
   return (
     <div>
       <h1>Main Page</h1>
-      <ControlledForm />
+      {/* <ControlledForm /> */}
       {/* <FetchVanilla /> */}
       {/* <FetchExamplePost /> */}
       {/* <FetchExampleAxiosPost /> */}
       {/* <FetchVanillaWithHeaders /> */}
       {/* <LifeCycle /> */}
+      <TextInput/>
     </div>
   );
 }
