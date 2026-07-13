@@ -41,7 +41,7 @@ export default function FetchExampleAxiosPost() {
 
   return (
     <>
-      <h1>Axios POST-PUT-DELELETE</h1>
+      <h1>Axios POST-PUT-DELETE</h1>
       <div>
         <button onClick={handlePost}>Create Post</button>
         <button onClick={handlePut}>Update Post</button>
