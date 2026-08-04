@@ -1,33 +1,22 @@
 'use client';
 
-
 // import { useState } from 'react';
 function MultiInputForm() {
-
   return (
-    <form >
+    <form>
       <label>
         First Name:
-        <input
-          type="text"
-          name="firstName"
-        />
+        <input type="text" name="firstName" />
       </label>
       <br />
       <label>
         Last Name:
-        <input
-          type="text"
-          name="lastName"
-        />
+        <input type="text" name="lastName" />
       </label>
       <br />
       <label>
         Email:
-        <input
-          type="email"
-          name="email"
-        />
+        <input type="email" name="email" />
       </label>
       <br />
       <button type="submit">Submit</button>
@@ -35,12 +24,6 @@ function MultiInputForm() {
   );
 }
 export default MultiInputForm;
-
-
-
-
-
-
 
 // import React, { useState } from 'react';
 // function MultiInputForm() {
